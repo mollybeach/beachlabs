@@ -1,0 +1,132 @@
+.article {
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.article h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.lead {
+  margin: 0 0 1.75rem;
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  max-width: 36rem;
+}
+
+.article h2 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.15rem;
+}
+
+.article p,
+.article li {
+  color: var(--text-secondary);
+}
+
+.article strong {
+  color: var(--text);
+}
+
+.article ul,
+.steps {
+  padding-left: 1.25rem;
+  color: var(--text-secondary);
+}
+
+.article li,
+.steps li {
+  margin-bottom: 0.5rem;
+}
+
+.steps {
+  margin: 0;
+}
+
+.cards {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1rem 1.15rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--border-bright);
+  background: var(--surface-elevated);
+  text-decoration: none;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.card:hover {
+  border-color: var(--accent);
+  background: var(--surface-card);
+  text-decoration: none;
+}
+
+.cardLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-glow);
+  font-family: var(--font-mono);
+}
+
+.cardValue {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.cardHint {
+  font-size: 0.85rem;
+  color: var(--text-tertiary);
+}
+
+.faq {
+  margin: 0;
+}
+
+.faqItem {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.faqItem:first-of-type {
+  padding-top: 0;
+}
+
+.faqItem dt {
+  margin: 0 0 0.4rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.faqItem dd {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.response {
+  margin-top: 2rem;
+  padding: 1rem 1.15rem;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(13, 148, 136, 0.25);
+  background: rgba(13, 148, 136, 0.08);
+  font-size: 0.95rem;
+}

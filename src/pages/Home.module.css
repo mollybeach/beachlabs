@@ -1,0 +1,248 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+.hero {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-glow);
+  font-family: var(--font-mono);
+}
+
+.liveDot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--live);
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.7);
+}
+
+.title {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 5vw, 2.85rem);
+  line-height: 1.12;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.gradient {
+  background: linear-gradient(135deg, var(--accent-glow), var(--accent-secondary));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.lead {
+  margin: 0 0 1.75rem;
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  max-width: 40rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.primary,
+.secondary {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.65rem 1.15rem;
+  border-radius: 0.6rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.primary {
+  color: white;
+  background: linear-gradient(135deg, var(--accent), var(--accent-dim));
+  box-shadow: 0 8px 28px rgba(13, 148, 136, 0.35);
+  border: 1px solid rgba(45, 212, 191, 0.25);
+}
+
+.primary:hover {
+  filter: brightness(1.06);
+  text-decoration: none;
+}
+
+.secondary {
+  color: var(--text);
+  border: 1px solid var(--border-bright);
+  background: var(--surface-elevated);
+}
+
+.secondary:hover {
+  background: var(--surface-card);
+  border-color: var(--accent-soft);
+  text-decoration: none;
+}
+
+.sectionTitle {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.sectionLead {
+  margin: 0 0 1.5rem;
+  max-width: 36rem;
+  color: var(--text-secondary);
+}
+
+.productGrid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.productCard {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 1.35rem 1.4rem;
+  border-radius: 0.85rem;
+  border: 1px solid var(--border-bright);
+  background: var(--surface-elevated);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+}
+
+.productCardAlt {
+  border-color: rgba(99, 102, 241, 0.35);
+  background: linear-gradient(
+    165deg,
+    rgba(99, 102, 241, 0.08) 0%,
+    var(--surface-elevated) 55%
+  );
+}
+
+.productEyebrow {
+  margin: 0 0 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--accent-glow);
+  font-family: var(--font-mono);
+}
+
+.productName {
+  margin: 0 0 0.65rem;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.productDesc {
+  margin: 0 0 0.85rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  flex: 1;
+}
+
+.productBullets {
+  margin: 0 0 0.85rem;
+  padding-left: 1.1rem;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.productBullets li {
+  margin-bottom: 0.3rem;
+}
+
+.productBullets li::marker {
+  color: var(--accent);
+}
+
+.productReq {
+  margin: 0 0 1rem;
+  font-size: 0.8rem;
+  color: var(--text-tertiary);
+  font-family: var(--font-mono);
+}
+
+.productActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.productPrimary,
+.productSecondary {
+  display: inline-flex;
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.5rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.productPrimary {
+  color: white;
+  background: var(--accent);
+}
+
+.productPrimary:hover {
+  filter: brightness(1.08);
+  text-decoration: none;
+}
+
+.productSecondary {
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.productSecondary:hover {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.aboutText {
+  margin: 0 0 1rem;
+  max-width: 42rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.aboutContact {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.products,
+.about {
+  animation: fadeIn 0.55s ease 0.08s both;
+}
