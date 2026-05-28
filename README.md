@@ -42,18 +42,18 @@ npm run preview
 
 ## Custom domain
 
-Point `beachlabs.app` in Vercel → Settings → Domains.
+Point `www.beachlabs.app` (and apex `beachlabs.app` redirect) in Vercel → Settings → Domains.
 
 | Use case | Example URL |
 |----------|-------------|
-| Company home | `https://beachlabs.app/` |
+| Company home | `https://www.beachlabs.app/` |
 | Ghost Mind (product site) | `https://ghostmind.io/` |
 | Ghost Mind App Store Support | `https://ghostmind.io/support` |
 | Ghost Mind Privacy | `https://ghostmind.io/privacy` |
-| Ghost Mind overview on Beach Labs | `https://beachlabs.app/ghost-mind` |
+| Ghost Mind overview on Beach Labs | `https://www.beachlabs.app/ghost-mind` |
 | InstaDemo (product site) | `https://instademo.io/` |
 | InstaDemo Privacy | `https://instademo.io/privacy` |
-| InstaDemo overview on Beach Labs | `https://beachlabs.app/instademo` |
+| InstaDemo overview on Beach Labs | `https://www.beachlabs.app/instademo` |
 
 ## App Store screenshots (Ghost Mind)
 

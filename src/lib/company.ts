@@ -3,7 +3,8 @@ export const COMPANY = {
   legalName: "Beachlabs LLC",
   displayName: "Beach Labs",
   email: "admin@beachlabs.app",
-  domain: "beachlabs.app",
+  domain: "www.beachlabs.app",
+  siteUrl: "https://www.beachlabs.app/",
   state: "Washington",
   foundedEffective: "May 27, 2026",
 } as const;
